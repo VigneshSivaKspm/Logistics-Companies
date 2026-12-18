@@ -1,0 +1,51 @@
+:root {
+  /* Complete Logistics Colour System */
+  --color-logistics-cobalt: #173D9E;
+  --color-deep-transit-blue: #10245C;
+  --color-network-navy: #08152F;
+  --color-signal-lime: #D2F34A;
+  --color-accessible-lime: #496500;
+  --color-route-blue: #4069E8;
+  --color-pure-white: #FFFFFF;
+  --color-transit-white: #F5F7FA;
+  --color-mist-grey: #E9EDF3;
+  --color-steel-graphite: #202A38;
+  --color-muted-slate: #566478;
+  --color-technical-border: #D8E0EB;
+  --color-soft-blue: #E8EEFF;
+  --color-pale-lime: #F0F8D4;
+  --color-signal-green: #27704B;
+  --color-silver-blue: #BAC7DF;
+
+  /* Mandatory Legendary One Developer Attribution Gradient */
+  --legendary-one-gradient: linear-gradient(90deg, #0066E6 0%, #22C8F4 28%, #65D6B1 55%, #91D66A 78%, #C9EE48 100%);
+
+  /* Typography Families */
+  --font-display: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-body: 'Public Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1536px;
+  --container-standard: 1320px;
+  --header-offset: 112px;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--header-offset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-transit-white);
+  color: var(--color-steel-graphite);
+  overflow-x: hidden;
+  line-height: 1.6;
+}

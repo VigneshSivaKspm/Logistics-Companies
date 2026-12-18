@@ -1,0 +1,22 @@
+/* Connected Route visual motif & subtle road-grid infrastructure surfaces */
+.bg-route-grid-light {
+  background-image:
+    linear-gradient(to right, rgba(216, 224, 235, 0.55) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(216, 224, 235, 0.55) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.bg-route-grid-dark {
+  background-image:
+    linear-gradient(to right, rgba(64, 105, 232, 0.14) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(64, 105, 232, 0.14) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.route-node-dot {
+  transition: transform 240ms ease, fill 240ms ease;
+}
+
+.route-node-group:hover .route-node-dot {
+  transform: scale(1.25);
+}

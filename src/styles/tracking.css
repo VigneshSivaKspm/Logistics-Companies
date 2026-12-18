@@ -1,0 +1,10 @@
+.tracking-panel {
+  border-radius: 14px;
+  border: 1px solid var(--color-technical-border);
+  background-color: var(--color-pure-white);
+  box-shadow: 0 20px 44px -20px rgba(8, 21, 47, 0.12);
+}
+
+.tracking-stage-connector {
+  position: relative;
+}

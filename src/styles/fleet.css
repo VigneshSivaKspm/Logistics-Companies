@@ -1,0 +1,25 @@
+.fleet-card-surface {
+  border-radius: 12px;
+  border: 1px solid var(--color-technical-border);
+  background-color: var(--color-pure-white);
+  transition: border-color 240ms ease, box-shadow 240ms ease, transform 240ms ease;
+}
+
+.fleet-card-surface:hover {
+  border-color: var(--color-logistics-cobalt);
+  box-shadow: 0 14px 32px -12px rgba(8, 21, 47, 0.12);
+}
+
+.fleet-image-zoom img {
+  transition: transform 480ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.fleet-card-surface:hover .fleet-image-zoom img {
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .fleet-card-surface:hover .fleet-image-zoom img {
+    transform: none;
+  }
+}

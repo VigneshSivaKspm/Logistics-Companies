@@ -1,0 +1,58 @@
+export const LOGISTICS_PROCESS_STAGES = [
+  {
+    stage: '01',
+    title: 'Requirements Understanding',
+    description: 'Review illustrative cargo categories, transportation needs and destination information.',
+    image: '/images/process-planning.jpg',
+    imageAlt: 'Logistics planners reviewing commercial freight schedules and cargo specifications',
+  },
+  {
+    stage: '02',
+    title: 'Vehicle and Service Selection',
+    description: 'Present the process of considering appropriate transportation and vehicle categories.',
+    image: '/images/fleet-19ft.jpg',
+    imageAlt: 'Commercial freight truck evaluated for business cargo requirements',
+  },
+  {
+    stage: '03',
+    title: 'Shipment Preparation',
+    description: 'Showcase supporting documentation and goods preparation concepts.',
+    image: '/images/service-ptl.jpg',
+    imageAlt: 'Wrapped commercial pallets and packaged cartons prepared for loading',
+  },
+  {
+    stage: '04',
+    title: 'Collection and Handling',
+    description: 'Present professionally coordinated goods collection and handling information.',
+    image: '/images/service-ftl.jpg',
+    imageAlt: 'Commercial vehicle aligned cleanly at a loading bay for organised collection',
+  },
+  {
+    stage: '05',
+    title: 'Transportation Coordination',
+    description: 'Demonstrate the organisation of cargo movement through appropriate transportation arrangements.',
+    image: '/images/service-road-freight.jpg',
+    imageAlt: 'Heavy freight transport travelling smoothly along an expressway corridor',
+  },
+  {
+    stage: '06',
+    title: 'Destination Processing',
+    description: 'Present illustrative warehouse, distribution or receiving activities where relevant.',
+    image: '/images/warehouse-panorama.jpg',
+    imageAlt: 'Organised distribution warehouse interior handling incoming commercial freight',
+  },
+  {
+    stage: '07',
+    title: 'Delivery Coordination',
+    description: 'Showcase final-stage shipment information and business communication.',
+    image: '/images/service-last-mile.jpg',
+    imageAlt: 'Light commercial delivery vehicle executing final-mile business distribution',
+  },
+  {
+    stage: '08',
+    title: 'Completion Review',
+    description: 'Present the role of shipment records and customer communication after transportation.',
+    image: '/images/process-review.jpg',
+    imageAlt: 'Operations coordinator verifying completed shipment documentation records',
+  },
+];

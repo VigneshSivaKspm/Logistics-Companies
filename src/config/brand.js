@@ -1,0 +1,58 @@
+export const BRAND_CONFIG = {
+  businessName: 'LEO Logistics',
+  shortName: 'LEO',
+  descriptor: 'Transportation & Supply Chain',
+  tagline: 'Moving Businesses. Connecting Possibilities.',
+  officialLogoUrl: 'https://www.legendaryone.in/logo.png',
+  localLogoPath: '/images/leo-logo.png',
+  domain: 'leo-logisticscompanies.vercel.app',
+  isDemonstration: true,
+  demonstrationStatus:
+    'LEO Logistics is a fictional logistics demonstration website. Fleet information, shipment references, transportation routes, warehouse specifications, business statistics, case studies and testimonials are illustrative.',
+  trackingNotice:
+    'Interactive shipment tracking demonstration — no real shipments, GPS devices or logistics systems are connected.',
+  privacyNotice:
+    'Do not upload or share shipment documents, invoices, identification details or confidential business information through this demonstration website.',
+  enquiryNotice:
+    'This is a demonstration website. Freight enquiries, shipment details and bookings are not collected or processed.',
+  contact: {
+    address: 'Logistics Business Centre, Your City, Tamil Nadu, India',
+    locationShort: 'Tamil Nadu, India',
+    phone: '+91 XXXXX XXXXX',
+    email: 'freight@example.com',
+    hours: 'Monday–Saturday, 9 AM–6 PM',
+    sundayHours: 'Sunday: By arrangement — demonstration only',
+  },
+  utilitySummary: 'Road Freight • Warehousing • Distribution • Supply Chain Solutions',
+  navLinks: [
+    { label: 'Home', href: '#home', id: 'home' },
+    { label: 'Services', href: '#services', id: 'services' },
+    { label: 'Fleet', href: '#fleet', id: 'fleet' },
+    { label: 'Our Network', href: '#network', id: 'network' },
+    { label: 'Warehousing', href: '#warehousing', id: 'warehousing' },
+    { label: 'About', href: '#about', id: 'about' },
+  ],
+  theme: {
+    logisticsCobalt: '#173D9E',
+    deepTransitBlue: '#10245C',
+    networkNavy: '#08152F',
+    signalLime: '#D2F34A',
+    accessibleLime: '#496500',
+    routeBlue: '#4069E8',
+    pureWhite: '#FFFFFF',
+    transitWhite: '#F5F7FA',
+    mistGrey: '#E9EDF3',
+    steelGraphite: '#202A38',
+    mutedSlate: '#566478',
+    technicalBorder: '#D8E0EB',
+    softBlue: '#E8EEFF',
+    paleLime: '#F0F8D4',
+    signalGreen: '#27704B',
+    silverBlue: '#BAC7DF',
+  },
+  developerAttribution: {
+    prefix: 'Crafted By',
+    brandName: 'Legendary One',
+    url: 'https://www.legendaryone.in/',
+  },
+};
